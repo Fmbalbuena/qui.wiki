@@ -25,4 +25,5 @@ Command|Type|Description
 |`>`   |`i`, `i`|Add two numbers
 |LF    |-   |TODO
 |`I`   |`a` |Duplicate
+|`i`   |`a`, `a`|If two values are equal, skip the next command
 |`s`   |`a`, `a`|Swap two values
