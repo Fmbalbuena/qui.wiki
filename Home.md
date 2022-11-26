@@ -22,6 +22,7 @@ Command|Type|Description
 |`7`   |`i` |Push `i7`
 |`8`   |`i` |Push `i8`
 |`9`   |`i` |Push `i9`
-|`>`   |`i`. `i`|Add two numbers
+|`>`   |`i`, `i`|Add two numbers
 |LF    |-   |TODO
 |`I`   |`a` |Duplicate
+|`s`   |`a`, `a`|Swap two values
